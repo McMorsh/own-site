@@ -5,12 +5,13 @@
 
 **C++/Qt Developer | Cross-platform Desktop | Linux**
 
-Ростов-на-Дону, Россия. Рассматриваю удалённую работу, гибридный формат и переезд.
+Ростов-на-Дону, Россия. Рассматриваю офис, гибрид, удалённо и стажировки. Готов к переезду.
 
 - Телефон: +7 (904) 502-15-02
 - Telegram: [@Mac_Mash](https://t.me/Mac_Mash)
 - Email: [ilyawook@yandex.ru](mailto:ilyawook@yandex.ru)
 - GitHub: [github.com/McMorsh](https://github.com/McMorsh)
+- Android-направление: [резюме и проекты на Kotlin](android.md)
 
 ## Обо мне
 
@@ -116,11 +117,11 @@ C++-разработчик с коммерческим опытом создан
 
 ## Учебные и личные проекты
 
-### [MandelbrotFractalGeneration](https://github.com/McMorsh/MandelbrotFractalGeneration)
+### [FractalGeneration](https://github.com/McMorsh/FractalGeneration)
 
-**C++, raylib, OpenMP, CMake**
+**C++20, OpenMP, OpenCL, AVX2, CMake, GoogleTest**
 
-Приложение для генерации и визуализации множества Мандельброта. Реализовал параллельные вычисления с OpenMP и организовал сборку через CMake.
+Интерактивный визуализатор фракталов: Мандельброт, Жюлиа и Burning Ship. Реализовал параллельные вычисления через OpenMP и фоновый рендер кадра, добавил GPU-бэкенд на OpenCL с фолбэком на AVX2 и скалярный код, экспорт PNG до 8K и GIF-анимации. Покрыл логику тестами GoogleTest, настроил сборку на CMake и CI на GitHub Actions.
 
 ### [Библиотека параллельных эволюционных алгоритмов оптимизации](https://github.com/McMorsh/metaheuristics_lib)
 
@@ -133,3 +134,9 @@ C++-разработчик с коммерческим опытом создан
 **Python, FastAPI, REST API, JSON, pytest**
 
 Реализовал REST API для управления миграциями рабочих нагрузок, CRUD-операции и хранение данных через паттерн Repository. Добавил генерацию идентификаторов, безопасную запись файлов через `os.replace` и тесты на pytest и requests.
+
+### [NutriTrack](https://github.com/McMorsh/NutriTrack)
+
+**Kotlin, Jetpack Compose, Material 3, Navigation Compose**
+
+Android-приложение для учёта приёма спортивных добавок. Реализовал экраны Home, Add, Progress и Profile, навигацию, тему Material 3 и карточки. Сейчас перевожу проект на Room и сетевой слой, добавляю ViewModel и тесты. Подробнее в [Android-версии резюме](android.md).

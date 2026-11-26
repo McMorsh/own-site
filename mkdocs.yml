@@ -1,16 +1,20 @@
 site_name: McMorsh Web
-site_url: https://McMorsh.github.io/own-site/
+site_url: https://mcmorsh.github.io/own-site/
 
 theme:
   name: material
   palette:
     - scheme: slate          # Темная тема
       primary: indigo       # Основной цвет
-      accent: teal          # Допольнительный цвет(кнопки)
+      accent: teal          # Дополнительный цвет (кнопки)
   features:
-    - navigations.tabs      # Наввигация вкладок сверху
-    - navigations.expand    # Авторазвотрот меню слева
+    - navigation.tabs       # Навигация вкладок сверху
+    - navigation.expand     # Автораскрытие меню слева
     - toc.integrate         # Оглавление справа
+
+nav:
+  - Главная: index.md
+  - Android: android.md
 
 markdown_extensions:
   - admonition              # Примечания
